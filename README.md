@@ -8,6 +8,17 @@ collects market data, it does **not** apply.
 Built as a tool-calling agent with [LangChain `create_agent`](https://docs.langchain.com/oss/python/langchain/agents),
 DeepSeek, and async Playwright — the LLM drives a real browser through tools.
 
+## Why
+
+The market signal for a technology — who's hiring for it, where, and how they use it — is
+scattered across LinkedIn job posts and locked behind its UI. This is the **first, raw
+extraction step**: it pulls that signal out of LinkedIn into plain, portable markdown files
+that live outside LinkedIn.
+
+Once the data is in your own `.md` files, it's yours to transform downstream — analysis,
+trend tracking, dashboards, or feeding another tool. This repo intentionally does only that
+one job: clean extraction.
+
 ## Features
 
 - **Filter-driven** — technology (keyword), location, radius, and recency come from `instructions.md`.
